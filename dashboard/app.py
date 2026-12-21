@@ -1,4 +1,4 @@
-
+import os
 from pathlib import Path
 from io import BytesIO
 from datetime import datetime
@@ -34,7 +34,7 @@ DATASET_PATH = (
     / "ecommerce-sales-v1.0.1-analysis.xlsx"
 )
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000")
 
 
 # ==================================================
