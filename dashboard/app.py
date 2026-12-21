@@ -74,6 +74,7 @@ page = st.sidebar.radio(
         "Customer Analytics",
         "Advanced Customer Analytics",
         "Forecasting",
+        "A/B Testing",
     ],
 )
 
@@ -1214,3 +1215,9 @@ elif page == "Advanced Customer Analytics":
          from dashboard.pages.advanced import render
 
          render(df)
+
+elif page == "A/B Testing":
+
+    from dashboard.pages.ab_testing import render
+
+    render()
