@@ -1,0 +1,14 @@
+﻿fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+statsmodels
+openpyxl
+plotly
+streamlit
+requests
+pytest
+jupyter
+ipykernel
+matplotlib
